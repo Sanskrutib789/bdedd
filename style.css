@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #fafafa;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: #ffe6eb;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.header, .trip-header {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.vlogs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 40px;
+}
+
+.vlog-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.vlog-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.btn {
+  display: inline-block;
+  margin: 15px;
+  padding: 10px 20px;
+  background: #ff9aa2;
+  color: white;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+.trip-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.trip-gallery img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.trip-content {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px;
+  line-height: 1.8;
+}
